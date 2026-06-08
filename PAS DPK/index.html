@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loffe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+    
+    <nav class="main-nav">
+        <h1>
+            <i class="fa-solid fa-mug-saucer"></i>
+            Loffee
+        </h1>
+
+        <div class="nav-con">
+            <a href="#section-home">Home</a>
+            <a href="#order">Menu</a>
+            <a href="#gallery">About</a>
+            <a href="#Contact">Contact</a>
+        </div>
+    </nav>
+
+    <nav class="sec-nav">
+        <h1>
+            <i class="fa-solid fa-mug-saucer"></i>
+            Loffee
+        </h1>
+
+        <input type="checkbox" id="btn-drop">
+        <label for="btn-drop">☰</label>   
+
+        <div class="mobile-menu">
+            <a href="#section-home">Home</a>
+            <a href="#order">Menu</a>
+            <a href="#gallery">About</a>
+            <a href="#Contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="home" id="section-home">
+        <div class="hoco-1">
+            <div class="hoco-box">
+                <h1>Your Daily <span style="color: rgb(28,116,59);">Brew,</span> Perfectly Crafted</h1>
+                <p>Experience the authentic taste of 100% organic coffee. From farm to cup, we ensure every sip brings you the pure essence of carefully selected Arabica beans.</p>
+                <div class="btn-wrap">
+                    <a href="#order">Order Now</a>
+                    <a href="#Contact">Contact Us</a>
+                </div>
+
+                <div class="ext-hoco">
+                    <div class="ext">
+                        <span>Ingredients</span>
+                        <h1>100% Organic</h1>
+                    </div>
+
+                    <hr>
+                    <div class="ext">
+                        <span>Material</span>
+                        <h1>Coffee Beverage</h1>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hoco-2">
+            <img src="img/Gemini_Generated_Image_e60kdfe60kdfe60k-removebg-preview.png" alt="">
+        </div>
+    </section>
+
+    <section class="sell">
+        <div class="sell-t">
+            <div class="t-right">
+                <span>LOVED BY OUR REGULARS</span>
+                <h1>Our Best Seller</h1>
+            </div>
+            <p>Hand-picked favourites from our menu — the cups that keep our guests coming back week after week.</p>
+    
+        </div>
+
+        <div class="sell-con">
+            <div class="sell-card">
+                <img src="seller/don't remove caption.jpg" alt="">
+                <div class="sell-text">
+                    <span>⭐⭐⭐⭐⭐ 4.9</span>
+                    <h1>Americano</h1>
+
+                    <div class="sell-prc">
+                        <h2>Rp 18.000</h2>
+                        <button onclick="Order(this)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sell-card">
+                <img src="seller/MACCHIATO CARAMEL HEALTHY avec 3 alternatives légères.jpg" alt="">
+                <div class="sell-text">
+                    <span>⭐⭐⭐⭐⭐ 4.9</span>
+                    <h1>Caramel Macchiato</h1>
+
+                    <div class="sell-prc">
+                        <h2>Rp 32.000</h2>
+                        <button onclick="Order(this)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sell-card">
+                <img src="seller/Iced Matcha Latte _ Munching with Mariyah.jpg" alt="">
+                <div class="sell-text">
+                    <span>⭐⭐⭐⭐⭐ 4.8</span>
+                    <h1>Matcha Latte</h1>
+
+                    <div class="sell-prc">
+                        <h2>Rp 26.000</h2>
+                        <button onclick="Order(this)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sell-card">
+                <img src="seller/download (6).jpg" alt="">
+                <div class="sell-text">
+                    <span>⭐⭐⭐⭐⭐ 4.9</span>
+                    <h1>Croissant</h1>
+
+                    <div class="sell-prc">
+                        <h2>Rp 25.000</h2>
+                        <button onclick="Order(this)">+ Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order" id="order">
+        <div class="title-or">
+            <span>OUR MENU</span>
+            <h1>Crafted with Care, Served with intention</h1>
+        </div>
+
+        <div class="flex-container">
+            <h1>Coffee</h1>
+            <h3>6 Pilihan tersedia</h3>
+
+            <div class="con-card">
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Caramel Macchiato</h2>
+                        <p>Espresso combined with vanilla syrup, milk, and caramel drizzle</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 32.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Americano</h2>
+                        <p>Rich espresso shots diluted with hot water</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 18.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Mocha Latte</h2>
+                        <p>Perfect blend of espresso, decadent chocolate, and warm milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 28.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Espresso</h2>
+                        <p>Pure shot of finely roasted Arabica beans</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 20.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Caffè Latte</h2>
+                        <p>Smooth espresso layered with creamy steamed milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 25.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Cappuccino</h2>
+                        <p>Espresso with steamed milk and thick layer of foam</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 35.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="flex-container">
+            <h1>Non Coffee</h1>
+            <h3>6 Pilihan tersedia</h3>
+
+            <div class="con-card">
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Mineral Water</h2>
+                        <p>Pure and refreshing bottled mineral water</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 8.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Signature Chocolate</h2>
+                        <p>Rich, dark cocoa blended perfectly with warm sweet milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 28.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Iced Lychee Tea</h2>
+                        <p>Refreshing brewed black tea infused with sweet lychee fruit</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 15.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Matcha Latte</h2>
+                        <p>Pure Japanese green tea layered with creamy steamed milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 26.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Thai Milk Tea</h2>
+                        <p>Authentic sweet Thai tea blended with confetti milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 18.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Taro Milk Tea</h2>
+                        <p>Sweet and nutty taro flavor infused with fresh milk</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 22.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="flex-container">
+            <h1>Snacks</h1>
+            <h3>8 Pilihan tersedia</h3>
+
+            <div class="con-card">
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Churros</h2>
+                        <p>Fried pastry dough dusted with sugar and cinnamon chocolate dip</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 22.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>French Fries</h2>
+                        <p>Crispy golden potato fries served with chili sauce</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 18.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Garlic Bread</h2>
+                        <p>Toasted baguette slices brushed with garlic butter and herbs</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 15.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Croissant</h2>
+                        <p>Classic, flaky, and buttery French pastry</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 25.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Club Sandwich</h2>
+                        <p>Toasted bread layered with chicken, egg, fresh lettuce, and mayo</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 30.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Onion Rings</h2>
+                        <p>Deep-fried battered onion rings served with barbecue sauce</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 17.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Cinnamon Roll</h2>
+                        <p>Sweet baked pastry dough filled with cinnamon and cream cheese glaze</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 24.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Nacho Chips</h2>
+                        <p>Crispy tortilla chips topped with melted cheese and savory sauce</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 27.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <div class="flex-container">
+            <h1>Dessert</h1>
+            <h3>4 Pilihan tersedia</h3>
+
+            <div class="con-card">
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Tiramisu Cake</h2>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers and mascarpone</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 35.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Chocolate Lava</h2>
+                        <p>Rich chocolate cake with gooey molten center, served with vanilla ice cream.</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 32.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Fruit Cheesecake</h2>
+                        <p>Creamy cheesecake topped with fresh seasonal berries and glaze</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 28.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="title-card">
+                        <h2>Panna Cotta</h2>
+                        <p>Silky smooth Italian cream dessert with a sweet strawberry coulis</p>
+                    </div>
+                    <div class="prc-btn">
+                        <span>Rp 20.000</span>
+                        <button onclick="OrderO(this)">+ Order</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <section class="gallery" id="gallery">
+        <div class="gallery-con1">
+            <div class="swiper-box">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="gallery/clifford-VobvKmG-StA-unsplash.jpg" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="gallery/david-dvoracek-12z0NP3X3LI-unsplash.jpg" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="gallery/do-nhu-Rz6gNjm03S4-unsplash.jpg" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="gallery/keghan-crossland-ZZxmc66SjfM-unsplash.jpg" alt="">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="gallery/nathan-dumlao-c2Y16tC3yO8-unsplash.jpg" alt="">
+                        </div>
+            
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-con2">
+            <div class="gallery-box">
+                <span>OUR STORY</span>
+                <h1>A quiet corner for great coffee.</h1>
+                <p>
+                    Loffee started as a cozy roastery built by friends who believed coffee should feel like a pause, not a rush. Today, our cafe still follows the same rhythm — slow-brewed drinks, honest ingredients, and a space that feels like home.
+                    <br><br>
+                    Every bean is sourced directly from Indonesian highland farms, roasted in-house weekly, and brewed by baristas who genuinely love what they do.
+                </p>
+
+                <div class="list-data">
+                    <div class="data">
+                        <h2>5,000+</h2>
+                        <h3>Happy Customer</h3>
+                    </div>
+
+                    <div class="data">
+                        <h2>30+</h2>
+                        <h3>Menu Items</h3>
+                    </div>
+
+                    <div class="data">
+                        <h2>4.9</h2>
+                        <h3>Average Rating</h3>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="review">
+        <div class="title-review">
+            <span>KIND WORDS</span>
+            <h1>Loved By Coffee People</h1>
+        </div>
+
+        <div class="review-con">
+            <div class="review-card">
+                <h3>Loffee</h3>
+                <span>⭐⭐⭐⭐⭐</span>
+                <p>“The cosiest cafe in town. Their signature latte is unmatched and the atmosphere is perfect for a slow morning.”</p>
+                <hr>
+
+                <div class="profile">
+                    <div class="circle-p">OS</div>
+
+                    <div class="name-p">
+                        <h1>Olyvia Syafitri</h1>
+                        <h2>Coffee Enthuasiast</h2>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div class="review-card">
+                <h3>Loffee</h3>
+                <span>⭐⭐⭐⭐⭐</span>
+                <p>“Tempatnya tenang banget buat nugas. Croissant-nya renyah parah dan rasa kopinya juara!”</p>
+                <hr>
+
+                <div class="profile">
+                    <div class="circle-p">AD</div>
+
+                    <div class="name-p">
+                        <h1>Aris Danuarta</h1>
+                        <h2>UI/UX Designer</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <h3>Loffee</h3>
+                <span>⭐⭐⭐⭐⭐</span>
+                <p>“Suka banget sama konsep minimalisnya. Matcha Latte mereka salah satu yang terbaik yang pernah gua coba di daerah sini.”</p>
+                <hr>
+
+                <div class="profile">
+                    <div class="circle-p">NT</div>
+
+                    <div class="name-p">
+                        <h1>Nadia Tamara</h1>
+                        <h2>Content Creator</h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="Contact">
+        <div class="contact-list">
+            <div class="contact-box">
+
+                <div class="contact-logo">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h1>ADDRESS</h1>
+                </div>
+                <p>Jl.Meditran 3 no 3 pd ranji</p>
+            </div>
+
+            <div class="contact-box">
+
+                <div class="contact-logo">
+                    <i class="fa-solid fa-clock"></i>
+                    <h1>HOURS</h1>
+                </div>
+                <p>Mon - Sun
+                    <br>
+                    10.00 - 22.00
+                </p>
+            </div>
+
+            <div class="contact-box">
+
+                <div class="contact-logo">
+                    <i class="fa-solid fa-phone"></i>
+                    <h1>PHONE</h1>
+                </div>
+                <p>+62 882 9507 3067</p>
+            </div>
+        </div>
+
+        <form class="send-box" action="#Contact">
+            <div class="send-t">
+                <h1>Send a Message</h1>
+                <span>Reservations, partnerships, or just a Hello</span>
+            </div>
+
+            <div class="input-con">
+                <div class="i-wrapper">
+                    <label for="Name">Name:</label>
+                    <input type="text" id="Name" placeholder="Type Your Name">
+                </div>
+    
+                <div class="i-wrapper">
+                    <label for="Email">Email:</label>
+                    <input type="text" placeholder="Type Your Email: (example@gmail.com)" id="Email">
+                </div>
+    
+                <div class="i-wrapper">
+                    <label for="Message">Message:</label>
+                    <input type="text" id="Message" placeholder="Tell us a bit more..">
+                </div>
+
+            </div>
+            <button type="reset">Send Message</button>
+
+        </form>
+
+    </section>
+    
+    <footer>
+        <h1>
+            <i class="fa-solid fa-mug-saucer"></i>
+            Loffee
+        </h1>
+
+        <div class="medsos-wrap">
+            <a href="https://www.instagram.com/liomaybe/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@jutojutooo" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/6288295073067" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+
+        <p>© 2026 Verdé Coffee. Brewed with care.</p>
+    </footer>
+
+
+     <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+        effect: "cards",
+        grabCursor: true,
+        });
+    </script>
+</body>
